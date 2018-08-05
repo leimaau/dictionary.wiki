@@ -1,0 +1,1 @@
+[移動端](https://github.com/leimaau/NaamBaakDict/wiki/移動端) - [PC端](https://github.com/leimaau/NaamBaakDict/wiki/PC端)
