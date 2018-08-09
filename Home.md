@@ -6,7 +6,7 @@
 
 ### 深藍詞典
 
-![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1533838146881&di=e312f0fe724f16a27d0e89229b6bc114&imgtype=jpg&src=http%3A%2F%2Fpic.2265.com%2Fupload%2F2017-3%2F201731317396118200.jpeg) ![](http://pcj4g4ziw.bkt.clouddn.com/image/appendix5.1/%E6%B7%B1%E8%93%9D%E8%AF%8D%E5%85%B8.jpg)
+![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1533838146881&di=e312f0fe724f16a27d0e89229b6bc114&imgtype=jpg&src=http%3A%2F%2Fpic.2265.com%2Fupload%2F2017-3%2F201731317396118200.jpeg)
 
 [深藍詞典官方網站](http://www.ssdlsoft.com/bluedict/)，深藍詞典可以安裝外掛字體以顯示生僻字，也可以自行設置字體樣式，可以顯示自定義的詞典圖片，功能多樣，但有廣告，操作稍微複雜，適合喜歡各種自定義的人羣。
 
@@ -34,7 +34,7 @@
 
 2、將.mdx .mdd兩種文件放入該詞典的詞庫路徑「/sdcard/eudb_en」中，重啓歐路詞典即可使用。
 
-![](http://oyh64ik7j.bkt.clouddn.com/文件.png) ![](http://pcj4g4ziw.bkt.clouddn.com/image/appendix5.1/%E6%AC%A7%E8%B7%AF%E8%AF%8D%E5%85%B8.jpg)
+![](http://oyh64ik7j.bkt.clouddn.com/文件.png) 
 
 如果安裝擴充詞庫的過程還是不清楚也可以參看[這裏](https://jingyan.baidu.com/article/495ba841b46de438b30ede9e.html)，IOS端的使用方法類似，參看[這裏](https://jingyan.baidu.com/article/fea4511a256077f7bb9125ea.html)。
 
@@ -77,4 +77,3 @@ PC端歐路詞典安裝擴充詞庫的過程參看[這裏](https://www.cr173.com
 mdict安裝擴充詞庫的過程參看[這裏](https://jingyan.baidu.com/article/fd8044fac616db5031137a1e.html)。
 
 附贈廣州話正音字典圖片版下載：[廣州話正音字典](https://www.pdawiki.com/forum/forum.php?mod=viewthread&tid=24908&extra=)
-
