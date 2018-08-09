@@ -24,6 +24,8 @@
 
 ### 移動端歐路詞典
 
+![](https://www.eudic.net/v4/images/index/en/index_section1.png)
+
 [歐路詞典官方網站](https://www.eudic.net/v4/en/app/eudic)，歐路詞典樣式簡單，操作方便，無廣告，但是不能自定義字體文件，不能顯示生僻字，不能顯示自定義的詞典圖片，功能比較少，適合喜歡簡單以及初次使用的人羣。
 
 1、在[這裏](https://www.eudic.net/v4/en/app/download)下載歐路詞典最新的安裝包，歐路詞典支持多種平臺，下面以安卓版爲例，成功安裝後在手機中的路徑爲「/sdcard/eudb_en」。
@@ -37,6 +39,8 @@
 ## PC端
 
 ### GoldenDict
+
+![](http://www.xiazaiba.com/uploads/preview_img/2012/0224/2012022409411214472.jpg)
 
 GoldenDict下載和使用方法見[這裏](https://github.com/Dictionaryphile/GoldenDict_zh_manual/blob/master/%E7%BB%86%E8%8A%82%E6%95%99%E7%A8%8B/GoldenDict%20%E4%B8%8B%E8%BD%BD%E3%80%81%E5%AE%89%E8%A3%85%E3%80%81%E4%BD%BF%E7%94%A8%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B%5BWindows%20%E7%89%88%5D.md)。
 
@@ -59,6 +63,8 @@ font-family: Times New Roman, "Microsoft Yahei", HanaMinB, HanaMinA, Simsun;
 ```
 
 ### PC端歐路詞典
+
+![](https://www.eudic.net/v4/images/index/en/en_top_image2.png)
 
 PC端歐路詞典安裝擴充詞庫的過程參看[這裏](https://www.cr173.com/html/73989_1.html)
 
