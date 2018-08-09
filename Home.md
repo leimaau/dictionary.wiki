@@ -20,7 +20,7 @@
 
 ![](http://www.ssdlsoft.com/d/file/bluedict/help/first/2013-10-25/71f27d38487ba44fdf29058be44fa07e.jpg)
 
-如果安裝擴充詞庫過程還是不清楚也可以參看[這裏](https://jingyan.baidu.com/article/597a0643390120312b52431c.html)。更多操作說明請看[官方文檔](http://www.ssdlsoft.com/bluedict/help/first/)。
+如果安裝擴充詞庫的過程還是不清楚也可以參看[這裏](https://jingyan.baidu.com/article/597a0643390120312b52431c.html)。更多操作說明請看[官方文檔](http://www.ssdlsoft.com/bluedict/help/first/)。
 
 ### 移動端歐路詞典
 
@@ -32,25 +32,41 @@
 
 ![](http://oyh64ik7j.bkt.clouddn.com/文件.png)
 
-如果安裝擴充詞庫過程還是不清楚也可以參看[這裏](https://jingyan.baidu.com/article/495ba841b46de438b30ede9e.html)，IOS端的使用方法類似，參看[這裏](https://jingyan.baidu.com/article/fea4511a256077f7bb9125ea.html)。
+如果安裝擴充詞庫的過程還是不清楚也可以參看[這裏](https://jingyan.baidu.com/article/495ba841b46de438b30ede9e.html)，IOS端的使用方法類似，參看[這裏](https://jingyan.baidu.com/article/fea4511a256077f7bb9125ea.html)。
 
 ## PC端
 
 ### GoldenDict
 
-GoldenDict下載和使用方法見[這裏](https://github.com/Dictionaryphile/GoldenDict_zh_manual/blob/master/%E7%BB%86%E8%8A%82%E6%95%99%E7%A8%8B/GoldenDict%20%E4%B8%8B%E8%BD%BD%E3%80%81%E5%AE%89%E8%A3%85%E3%80%81%E4%BD%BF%E7%94%A8%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B%5BWindows%20%E7%89%88%5D.md)。
+GoldenDict下載和使用方法見[這裏](https://github.com/Dictionaryphile/GoldenDict_zh_manual/blob/master/细节教程/GoldenDict 下载、安装、使用入门教程[Windows 版].md)。
 
-注意：生僻字的顯示要求電腦安裝有相應的字體，例如[日本花園明朝體](http://fonts.mobanwang.com/201105/9880.html)與宋體-方正超大字符集
+PS：生僻字的顯示要求電腦安裝有相應的字體，例如[日本花園明朝體](http://fonts.mobanwang.com/201105/9880.html)與[宋體-方正超大字符集](http://www.sozi.cn/ziti/201009062259.html)，參看[如何顯示七萬多漢字](http://www.zdic.net/appendix/f18.htm)。
+
+我的「portable/article-style.css」的內容是
+
+```css
+* {
+font-family: Times New Roman, 华文中宋, HanaMinB, HanaMinA, Simsun;
+}
+```
+
+我的「portable/qt-style.css」的內容是
+
+```css
+* {
+font-family: Times New Roman, "Microsoft Yahei", HanaMinB, HanaMinA, Simsun;
+}
+```
 
 ### PC端歐路詞典
 
-PC端歐路詞典安裝擴充詞庫過程參看[這裏](https://www.cr173.com/html/73989_1.html)
+PC端歐路詞典安裝擴充詞庫的過程參看[這裏](https://www.cr173.com/html/73989_1.html)
 
 ### mdict
 
 [mdict官方網站](http://www.mdict.cn/wp/?lang=zh)，mdict簡潔方便，特別適合圖片版的詞庫。
 
-mdict安裝過程參看[這裏](https://jingyan.baidu.com/article/fd8044fac616db5031137a1e.html)。
+mdict安裝擴充詞庫的過程參看[這裏](https://jingyan.baidu.com/article/fd8044fac616db5031137a1e.html)。
 
 附贈廣州話正音字典圖片版下載：[廣州話正音字典](https://www.pdawiki.com/forum/forum.php?mod=viewthread&tid=24908&extra=)
 
