@@ -1,4 +1,4 @@
-# 詞典安裝簡易指南
+# 開源詞典安裝簡易指南
 
 ## 移動端
 
@@ -39,6 +39,8 @@
 如果安裝擴充詞庫的過程還是不清楚也可以參看[這裏](https://jingyan.baidu.com/article/495ba841b46de438b30ede9e.html)，IOS端的使用方法類似，參看[這裏](https://jingyan.baidu.com/article/fea4511a256077f7bb9125ea.html)。
 
 ## PC端
+
+目前可以在移動端使用開源詞典的軟件有「mdict」、「GoldenDict」和「歐路詞典」等，從使用便利的角度推薦使用「GoldenDict」和「歐路詞典」。
 
 ### GoldenDict
 
