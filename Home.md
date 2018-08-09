@@ -70,7 +70,7 @@ font-family: Times New Roman, "Microsoft Yahei", HanaMinB, HanaMinA, Simsun;
 
 ![](https://www.eudic.net/v4/images/index/en/en_top_image2.png)
 
-PC端歐路詞典安裝擴充詞庫的過程參看[這裏](https://www.cr173.com/html/73989_1.html)
+[歐路詞典官方網站](https://www.eudic.net/v4/en/app/eudic)，PC端歐路詞典安裝擴充詞庫的過程與移動端類似，也可以參看[這裏](https://www.cr173.com/html/73989_1.html)。
 
 ### mdict
 
