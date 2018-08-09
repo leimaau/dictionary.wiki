@@ -1,9 +1,76 @@
-## 詞典安裝指南
+## 詞典安裝簡易指南
 
-* [移動端](https://github.com/leimaau/NaamBaakDict/wiki/移動端)
-    * [深藍詞典](https://github.com/leimaau/NaamBaakDict/wiki/深藍詞典)
-    * [移動端歐路詞典](https://github.com/leimaau/NaamBaakDict/wiki/移動端歐路詞典)
-* [PC端](https://github.com/leimaau/NaamBaakDict/wiki/PC端)
-    * [goldendict](https://github.com/leimaau/NaamBaakDict/wiki/goldendict)
-    * [PC端歐路詞典](https://github.com/leimaau/NaamBaakDict/wiki/PC端歐路詞典)
-    * [mdict](https://github.com/leimaau/NaamBaakDict/wiki/mdict)
+### 移動端
+
+
+目前可以在移動端使用外掛字典的軟件有「mdict」、「goldendict」、「深藍詞典」、[歐路詞典]，從使用便利的角度推薦使用「深藍詞典」和「歐路詞典」。
+
+特性對比
+
+深藍詞典可以安裝外掛字體以顯示生僻字，也可以自行設置字體樣式，可以顯示自定義的詞典圖片，功能多樣，但有廣告，操作稍微複雜，適合喜歡各種自定義的人羣；
+
+歐路詞典樣式簡單，操作方便，無廣告，但是不能自定義字體文件，不能顯示生僻字，不能顯示自定義的詞典圖片，功能比較少，適合喜歡簡單以及初次使用的人羣。
+
+
+
+#### 深藍詞典
+
+[深藍詞典官方網站](http://www.ssdlsoft.com/bluedict/)
+
+安裝步驟
+
+第一步
+
+在[這裏](http://www.ssdlsoft.com/bluedict/download/)下載安裝包，安裝入手機。
+
+需要顯示生僻字可以使用[外掛字體](http://www.ssdlsoft.com/bluedict/help/jiqiao/)
+
+第二步
+
+第三步
+
+#### 移動端歐路詞典
+
+
+[歐路詞典官方網站](https://www.eudic.net/v4/en/app/eudic)
+
+安裝步驟
+
+第一步
+
+第二步
+
+安裝好歐路詞典後，只要把上面的mdx與mdd文件放到手機的eudb_en文件夾即可。
+
+![安卓手機的文件管理夾](http://oyh64ik7j.bkt.clouddn.com/%E6%96%87%E4%BB%B6.png)
+
+ 第三步
+
+
+### PC端
+
+#### goldendict
+
+GoldenDict下載和使用方法見[這裏](https://github.com/Dictionaryphile/GoldenDict_zh_manual/blob/master/%E7%BB%86%E8%8A%82%E6%95%99%E7%A8%8B/GoldenDict%20%E4%B8%8B%E8%BD%BD%E3%80%81%E5%AE%89%E8%A3%85%E3%80%81%E4%BD%BF%E7%94%A8%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B%5BWindows%20%E7%89%88%5D.md)。
+
+注意：生僻字的顯示要求電腦安裝有相應的字體，例如[日本花園明朝體](http://fonts.mobanwang.com/201105/9880.html)與宋體-方正超大字符集
+
+#### PC端歐路詞典
+
+[歐路詞典官方網站](https://www.eudic.net/v4/en/app/eudic)
+
+## 安裝步驟
+
+### 第一步
+
+### 第二步
+
+### 第三步
+
+
+#### mdict
+
+關於這份讀音表的說明參見[這裏](https://www.pdawiki.com/forum/forum.php?mod=viewthread&tid=23065&extra=page%3D1)。
+
+附贈廣州話正音字典圖片版下載：[廣州話正音字典](https://www.pdawiki.com/forum/forum.php?mod=viewthread&tid=24908&extra=)
+
