@@ -1,4 +1,4 @@
-## 詞典安裝指南
+## 開源詞典安裝指南
 
 * [移動端](https://github.com/leimaau/NaamBaakDict/wiki#移動端)
     * [深藍詞典](https://github.com/leimaau/NaamBaakDict/wiki#深藍詞典)
