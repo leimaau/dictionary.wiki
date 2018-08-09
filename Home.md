@@ -2,32 +2,31 @@
 
 ### 移動端
 
-
-目前可以在移動端使用外掛字典的軟件有「mdict」、「goldendict」、「深藍詞典」、[歐路詞典]，從使用便利的角度推薦使用「深藍詞典」和「歐路詞典」。
-
-特性對比
+目前可以在移動端使用開源詞典的軟件有「mdict」、「GoldenDict」、「深藍詞典」和「歐路詞典」等，從使用便利的角度推薦使用「深藍詞典」和「歐路詞典」。
 
 深藍詞典可以安裝外掛字體以顯示生僻字，也可以自行設置字體樣式，可以顯示自定義的詞典圖片，功能多樣，但有廣告，操作稍微複雜，適合喜歡各種自定義的人羣；
 
 歐路詞典樣式簡單，操作方便，無廣告，但是不能自定義字體文件，不能顯示生僻字，不能顯示自定義的詞典圖片，功能比較少，適合喜歡簡單以及初次使用的人羣。
 
-
-
 #### 深藍詞典
 
 [深藍詞典官方網站](http://www.ssdlsoft.com/bluedict/)
 
-安裝步驟
+1、在[這裏](http://www.ssdlsoft.com/bluedict/download/)下載深藍詞典最新的安裝包，目前只支持安卓機，成功安裝後在手機中的路徑爲「/sdcard/BlueDict」。
 
-第一步
+2、爲了能夠顯示生僻字要使用[外掛字體](http://www.ssdlsoft.com/bluedict/help/jiqiao/)，在官方給的[網盤](https://pan.baidu.com/s/1slIAxAX)中，推薦下載「不明體支持EXT-B......」，將其改名爲「bluedict.ttf」，然後放入該詞典的外部字體路徑「/sdcard/BlueDict/Fonts」中。另外要注意的是，對於外文詞典以及本項目的詞典，國際音標顯示也需要相應的字體，打開深藍詞典，詞典管理 -> 在線下載 -> 音標字體，詞典會自動下載相應的字體。
 
-在[這裏](http://www.ssdlsoft.com/bluedict/download/)下載安裝包，安裝入手機。
+![](http://pcj4g4ziw.bkt.clouddn.com/image/wiki/NaamBaakDict/深蓝词典路径.jpg)
 
-需要顯示生僻字可以使用[外掛字體](http://www.ssdlsoft.com/bluedict/help/jiqiao/)
+3、詞庫文件一般包含兩種類型：以.mdx結尾的文件是詞庫的數據文件（必須），以.mdd結尾的文件是詞庫的發音文件（有些詞庫有，有些則沒有），而對於深藍詞典，它還能識別以.jpg結尾的圖片文件（非必須），以此作爲詞庫封面，這三種文件必須同名。現在把本項目的文件下載下來，把.mdx .mdd .jpg三種文件放入該詞典的詞庫路徑「/sdcard/BlueDict/Dicts」中（可在裏面建文件夾分類詞庫文件）。
 
-第二步
+重新打開深藍詞典即可使用，如果沒有顯示，查看詞典是否已經啓用。
 
-第三步
+![](http://www.ssdlsoft.com/d/file/bluedict/help/first/2013-10-25/71f27d38487ba44fdf29058be44fa07e.jpg)
+
+如果安裝過程還是不清楚也可以參看[這裏](https://jingyan.baidu.com/article/597a0643390120312b52431c.html)。
+
+更多操作說明請看[官方文檔](http://www.ssdlsoft.com/bluedict/help/first/)。
 
 #### 移動端歐路詞典
 
@@ -49,7 +48,7 @@
 
 ### PC端
 
-#### goldendict
+#### GoldenDict
 
 GoldenDict下載和使用方法見[這裏](https://github.com/Dictionaryphile/GoldenDict_zh_manual/blob/master/%E7%BB%86%E8%8A%82%E6%95%99%E7%A8%8B/GoldenDict%20%E4%B8%8B%E8%BD%BD%E3%80%81%E5%AE%89%E8%A3%85%E3%80%81%E4%BD%BF%E7%94%A8%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B%5BWindows%20%E7%89%88%5D.md)。
 
