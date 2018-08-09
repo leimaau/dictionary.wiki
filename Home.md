@@ -6,7 +6,7 @@
 
 ### 深藍詞典
 
-![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1533838146881&di=e312f0fe724f16a27d0e89229b6bc114&imgtype=jpg&src=http%3A%2F%2Fpic.2265.com%2Fupload%2F2017-3%2F201731317396118200.jpeg)
+![](http://pic.2265.com/upload/2017-3/201731317396986080.jpeg)
 
 [深藍詞典官方網站](http://www.ssdlsoft.com/bluedict/)，深藍詞典可以安裝外掛字體以顯示生僻字，也可以自行設置字體樣式，可以顯示自定義的詞典圖片，功能多樣，但有廣告，操作稍微複雜，適合喜歡各種自定義的人羣。
 
