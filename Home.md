@@ -12,7 +12,7 @@
 
 1、在[這裏](http://www.ssdlsoft.com/bluedict/download/)下載深藍詞典最新的安裝包，目前只支持安卓機，成功安裝後在手機中的路徑爲「/sdcard/BlueDict」。
 
-2、爲了能夠顯示生僻字要使用[外掛字體](http://www.ssdlsoft.com/bluedict/help/jiqiao/)，在官方給的[網盤](https://pan.baidu.com/s/1slIAxAX)中，推薦下載「不明體支持EXT-B......」，將其改名爲「bluedict.ttf」，然後放入該詞典的外部字體路徑「/sdcard/BlueDict/Fonts」中。另外要注意的是，對於外文詞典以及本項目的詞典，國際音標顯示也需要相應的字體，打開深藍詞典，詞典管理 -> 在線下載 -> 音標字體，詞典會自動下載相應的字體。
+2、爲了能夠顯示生僻字要使用[外部字體](http://www.ssdlsoft.com/bluedict/help/jiqiao/)，在官方給的[網盤](https://pan.baidu.com/s/1slIAxAX)中，推薦下載「不明體支持EXT-B......」，將其改名爲「bluedict.ttf」，然後放入該詞典的外部字體路徑「/sdcard/BlueDict/Fonts」中。另外要注意的是，對於外文詞典以及本項目的詞典，國際音標顯示也需要相應的字體，打開深藍詞典，詞典管理 -> 在線下載 -> 音標字體，詞典會自動下載相應的字體。
 
 ![](http://pcj4g4ziw.bkt.clouddn.com/image/wiki/NaamBaakDict/深蓝词典路径.jpg)
 
@@ -40,7 +40,7 @@
 
 ## PC端
 
-目前可以在移動端使用開源詞典的軟件有「mdict」、「GoldenDict」和「歐路詞典」等，從使用便利的角度推薦使用「GoldenDict」和「歐路詞典」。
+目前可以在PC端使用開源詞典的軟件有「mdict」、「GoldenDict」和「歐路詞典」等，從使用便利的角度推薦使用「GoldenDict」和「歐路詞典」。
 
 ### GoldenDict
 
