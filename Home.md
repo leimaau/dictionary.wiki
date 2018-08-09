@@ -38,11 +38,11 @@
 
 ### GoldenDict
 
-GoldenDict下載和使用方法見[這裏](https://github.com/Dictionaryphile/GoldenDict_zh_manual/blob/master/细节教程/GoldenDict 下载、安装、使用入门教程[Windows 版].md)。
+GoldenDict下載和使用方法見[這裏](https://github.com/Dictionaryphile/GoldenDict_zh_manual/blob/master/%E7%BB%86%E8%8A%82%E6%95%99%E7%A8%8B/GoldenDict%20%E4%B8%8B%E8%BD%BD%E3%80%81%E5%AE%89%E8%A3%85%E3%80%81%E4%BD%BF%E7%94%A8%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B%5BWindows%20%E7%89%88%5D.md)。
 
 PS：生僻字的顯示要求電腦安裝有相應的字體，例如[日本花園明朝體](http://fonts.mobanwang.com/201105/9880.html)與[宋體-方正超大字符集](http://www.sozi.cn/ziti/201009062259.html)，參看[如何顯示七萬多漢字](http://www.zdic.net/appendix/f18.htm)。
 
-我的「portable/article-style.css」的內容是
+我「portable/article-style.css」的內容是
 
 ```css
 * {
@@ -50,7 +50,7 @@ font-family: Times New Roman, 华文中宋, HanaMinB, HanaMinA, Simsun;
 }
 ```
 
-我的「portable/qt-style.css」的內容是
+我「portable/qt-style.css」的內容是
 
 ```css
 * {
