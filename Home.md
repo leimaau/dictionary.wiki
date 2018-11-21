@@ -14,7 +14,7 @@
 
 2、爲了能夠顯示生僻字要使用[外部字體](http://www.ssdlsoft.com/bluedict/help/jiqiao/)，在官方給的[網盤](https://pan.baidu.com/s/1slIAxAX)中，推薦下載「不明體支持EXT-B......」，將其改名爲「bluedict.ttf」，然後放入該詞典的外部字體路徑「/sdcard/BlueDict/Fonts」中。另外要注意的是，對於外文詞典以及本項目的詞典，國際音標顯示也需要相應的字體，打開深藍詞典，詞典管理 -> 在線下載 -> 音標字體，詞典會自動下載相應的字體。
 
-![](http://pcj4g4ziw.bkt.clouddn.com/image/wiki/NaamBaakDict/深蓝词典路径.jpg?imageView2/2/w/400)
+![](http://wx2.sinaimg.cn/large/69144085gy1fxfxxdx6hbj20b40jr74s.jpg)
 
 3、詞庫文件一般包含兩種類型：以.mdx結尾的文件是詞庫的數據文件（必須），以.mdd結尾的文件是詞庫的發音文件（有些詞庫有，有些則沒有），而對於深藍詞典，它還能識別以.jpg結尾的圖片文件（非必須），以此作爲詞庫封面，這三種文件必須同名。現在把本項目的文件下載下來，把.mdx .mdd .jpg三種文件放入該詞典的詞庫路徑「/sdcard/BlueDict/Dicts」中（可在裏面建文件夾分類詞庫文件）。
 
@@ -33,8 +33,6 @@
 1、在[這裏](https://www.eudic.net/v4/en/app/download)下載歐路詞典最新的安裝包，歐路詞典支持多種平臺，下面以安卓版爲例，成功安裝後在手機中的路徑爲「/sdcard/eudb_en」。
 
 2、將.mdx .mdd兩種文件放入該詞典的詞庫路徑「/sdcard/eudb_en」中，重啓歐路詞典即可使用。
-
-![](http://oyh64ik7j.bkt.clouddn.com/文件.png) 
 
 如果安裝擴充詞庫的過程還是不清楚也可以參看[這裏](https://jingyan.baidu.com/article/495ba841b46de438b30ede9e.html)，IOS端的使用方法類似，參看[這裏](https://jingyan.baidu.com/article/fea4511a256077f7bb9125ea.html)。
 
