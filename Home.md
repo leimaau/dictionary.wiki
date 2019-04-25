@@ -24,7 +24,7 @@
 
 如果安裝擴充詞庫的過程還是不清楚也可以參看[這裏](https://jingyan.baidu.com/article/597a0643390120312b52431c.html)。更多操作說明請看[官方文檔](http://www.ssdlsoft.com/bluedict/help/first/)。
 
-### 歐路詞典
+### 移動端歐路詞典
 
 ![](https://www.eudic.net/v4/images/index/en/index_section1.png)
 
@@ -64,7 +64,7 @@ font-family: Times New Roman, "Microsoft Yahei", HanaMinB, HanaMinA, Simsun;
 }
 ```
 
-### 歐路詞典
+### PC端歐路詞典
 
 ![](https://www.eudic.net/v4/images/index/en/en_top_image2.png)
 
