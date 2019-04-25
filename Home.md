@@ -24,7 +24,7 @@
 
 如果安裝擴充詞庫的過程還是不清楚也可以參看[這裏](https://jingyan.baidu.com/article/597a0643390120312b52431c.html)。更多操作說明請看[官方文檔](http://www.ssdlsoft.com/bluedict/help/first/)。
 
-### 移動端歐路詞典
+### 歐路詞典
 
 ![](https://www.eudic.net/v4/images/index/en/index_section1.png)
 
@@ -64,7 +64,7 @@ font-family: Times New Roman, "Microsoft Yahei", HanaMinB, HanaMinA, Simsun;
 }
 ```
 
-### PC端歐路詞典
+### 歐路詞典
 
 ![](https://www.eudic.net/v4/images/index/en/en_top_image2.png)
 
@@ -76,4 +76,3 @@ font-family: Times New Roman, "Microsoft Yahei", HanaMinB, HanaMinA, Simsun;
 
 mdict安裝擴充詞庫的過程參看[這裏](https://jingyan.baidu.com/article/fd8044fac616db5031137a1e.html)。
 
-附贈廣州話正音字典圖片版下載：[廣州話正音字典](https://www.pdawiki.com/forum/forum.php?mod=viewthread&tid=24908&extra=)
