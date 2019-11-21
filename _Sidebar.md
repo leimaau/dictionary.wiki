@@ -1,9 +1,6 @@
 ## 開源詞典安裝指南
 
-* [移動端](https://github.com/leimaau/NaamBaakDict/wiki#移動端)
-    * [深藍詞典](https://github.com/leimaau/NaamBaakDict/wiki#深藍詞典)
-    * [移動端歐路詞典](https://github.com/leimaau/NaamBaakDict/wiki#移動端歐路詞典)
-* [PC端](https://github.com/leimaau/NaamBaakDict/wiki#pc端)
-    * [GoldenDict](https://github.com/leimaau/NaamBaakDict/wiki#goldendict)
-    * [PC端歐路詞典](https://github.com/leimaau/NaamBaakDict/wiki#PC端歐路詞典)
-    * [mdict](https://github.com/leimaau/NaamBaakDict/wiki#mdict)
+* [深藍詞典](https://github.com/leimaau/NaamBaakDict/wiki#深藍詞典)
+* [歐路詞典（移動端）](https://github.com/leimaau/NaamBaakDict/wiki#歐路詞典（移動端）)
+* [GoldenDict（PC端）](https://github.com/leimaau/NaamBaakDict/wiki#GoldenDict（PC端）)
+* [Mdict（PC端）](https://github.com/leimaau/NaamBaakDict/wiki#Mdict（PC端）)
