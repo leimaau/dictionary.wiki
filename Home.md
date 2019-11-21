@@ -62,9 +62,9 @@ font-family: Times New Roman, "Microsoft Yahei", HanaMinB, HanaMinA, Simsun;
 }
 ```
 
-### mdict（PC端）
+## Mdict（PC端）
 
-[mdict](http://www.mdict.cn/wp/?lang=zh)簡潔方便，特別適合**圖片版**的詞庫。
+[Mdict](http://www.mdict.cn/wp/?lang=zh)簡潔方便，特別適合**圖片版**的詞庫。
 
 [如何使用Mdict及配置詞庫](https://jingyan.baidu.com/article/fd8044fac616db5031137a1e.html)。
 
