@@ -4,8 +4,6 @@
 
 ## 深藍詞典
 
-![](http://pic.2265.com/upload/2017-3/201731317396986080.jpeg)
-
 1、在[深藍詞典官網](http://www.ssdlsoft.com/bluedict/download/)下載安裝，目前只支持安卓，成功安裝後在手機中的路徑爲 `/sdcard/BlueDict`。
 
 2、顯示生僻字要使用[外部字體](http://www.ssdlsoft.com/bluedict/help/jiqiao/)，推薦下載[Droid Serif字體](http://www.downcc.com/font/323321.html) （或[這裏](http://yang16.com/4813.html)下載），將其改名爲「bluedict.ttf」，然後放入深藍詞典的外部字體路徑 `/sdcard/BlueDict/Fonts` 中。另外顯示國際音標也需要相應的字體，打開深藍詞典，**詞典管理 -> 在線下載 -> 音標字體**，詞典會自動下載音標字體。
@@ -66,5 +64,5 @@ font-family: Times New Roman, "Microsoft Yahei", HanaMinB, HanaMinA, Simsun;
 
 [Mdict](http://www.mdict.cn/wp/?lang=zh)簡潔方便，特別適合**圖片版**的詞庫。
 
-[如何使用Mdict及配置詞庫](https://jingyan.baidu.com/article/fd8044fac616db5031137a1e.html)。
+[如何使用Mdict及配置詞庫](https://jingyan.baidu.com/article/fd8044fac616db5031137a1e.html)
 
